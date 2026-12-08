@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Gelo Saborizado — Guia de Formulações</title>
+<meta name="claude:search" content="Guia interativo em português para o desenvolvimento de um gelo saborizado: 8 formulações (base, maracujá e coco), ingredientes com legislação, calorias aproximadas e roteiro de testes. Parecido com um painel de produto ou ficha técnica.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f4f3ee;--card:#f4f3ee;--tx:#070c26;--mu:#4a6a80;--ac:#070c26;--ac2:#deecf0;--bd:#c3d6de;--wa:#070c26;--wb:#deecf0}
+
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--card);border-bottom:1px solid var(--bd);display:flex;gap:4px;overflow-x:auto;padding:8px 12px;z-index:5}
+nav a{color:var(--mu);text-decoration:none;padding:6px 12px;border-radius:99px;white-space:nowrap;font-size:14px}nav a:hover{background:var(--ac2);color:var(--ac)}
+.w{max-width:980px;margin:auto;padding:0 18px}
+header{padding:48px 0 28px}h1{font-size:clamp(28px,6vw,46px);line-height:1.1;margin:0 0 10px}h1 span{color:var(--ac)}
+header p{color:var(--mu);max-width:600px;margin:0 0 20px}
+.stats{display:flex;gap:10px;flex-wrap:wrap}.stats div{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:10px 16px}.stats b{display:block;font-size:24px;color:var(--ac)}.stats small{color:var(--mu)}
+section{padding:34px 0}h2{font-size:26px;margin:0 0 4px}.sub{color:var(--mu);margin:0 0 18px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:18px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+button{font:inherit;cursor:pointer;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:99px;padding:7px 16px}
+button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.f h3{margin:0 0 2px;font-size:18px}.tag{display:inline-block;font-size:12px;padding:2px 10px;border-radius:99px;background:var(--ac2);color:var(--ac);margin-bottom:8px}
+.f p{margin:6px 0;font-size:15px}.f .k{color:var(--mu);font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+.diff{background:var(--wb);color:var(--wa);border-radius:8px;padding:6px 10px;font-size:14px;margin-top:8px}
+.kcal{font-size:13px;color:var(--mu);margin-top:8px;border-top:1px dashed var(--bd);padding-top:8px}.kcal b{color:var(--tx);font-size:16px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:640px;font-size:14px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--bd);text-align:center}th:first-child,td:first-child{text-align:left}th{color:var(--mu);font-weight:600}
+td.y{color:var(--ac);font-weight:700}td.n{color:var(--bd)}td.v{font-weight:600}
+.cal{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:14px}.cal input{width:90px;font:inherit;padding:6px 8px;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--tx)}
+.bar{display:grid;grid-template-columns:34px 1fr 90px;gap:10px;align-items:center;margin:7px 0;font-size:14px}.bar i{display:block;height:14px;border-radius:7px;background:var(--ac);transition:width .3s}.bar span:last-child{color:var(--mu);text-align:right}
+.note{font-size:13px;color:var(--mu);margin-top:10px}
+.ing{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px}.ing h3{margin:0;font-size:17px}.ing .id{font-size:12px;color:var(--mu)}
+.ing p{margin:6px 0;font-size:14.5px}.law{background:var(--ac2);border-radius:8px;padding:6px 10px;font-size:13.5px}
+.steps{counter-reset:s;display:grid;gap:12px}.step{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start}
+.step:before{counter-increment:s;content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--ac);color:#fff;display:grid;place-items:center;font-weight:700;font-size:18px}
+.step h3{margin:2px 0 4px;font-size:18px}.step ul{margin:0;padding-left:18px;font-size:15px}.chip{display:inline-block;background:var(--ac2);color:var(--ac);border-radius:99px;padding:1px 10px;font-size:13px;margin-left:6px}
+.q{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}.q div{padding:12px;border-radius:12px;background:var(--card);border:1px solid var(--bd);font-size:15px}
+.warn{background:var(--wb);color:var(--wa);border-radius:12px;padding:14px 16px;font-size:14.5px}.warn ul{margin:6px 0 0;padding-left:18px}
+footer{padding:30px 0;color:var(--mu);font-size:13px;text-align:center}
+details{border-radius:14px}summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+.grp{background:var(--card);border:1px solid var(--bd);margin-bottom:12px}.grp>summary{padding:16px 18px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:19px}.grp>summary small{color:var(--mu);font-size:14px;font-weight:400;display:block}
+summary:after{content:"▾";color:var(--ac);font-size:18px}details[open]>summary:after{content:"▴"}.grp>.in{padding:0 14px 14px;display:grid;gap:10px}
+.f{background:var(--bg);border:1px solid var(--bd)}.f>summary{padding:12px 14px;display:flex;justify-content:space-between;gap:8px;align-items:center;font-weight:600}.f>summary .tag{margin:0 0 0 auto}.f>.in{padding:0 14px 14px}
+.f .in p{margin:6px 0;font-size:15px}.tips{margin:6px 0 0;padding-left:18px;font-size:14.5px}
+ol.st{counter-reset:s;list-style:none;padding:0;margin:12px 0 0;display:grid;gap:8px}ol.st li{counter-increment:s;display:grid;grid-template-columns:30px 1fr;gap:10px;font-size:14.5px}ol.st li:before{content:counter(s);width:28px;height:28px;border-radius:50%;background:var(--ac);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ac);color:#fff;padding:8px 14px;z-index:20}.skip:focus{left:8px;top:8px}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:8;display:flex;align-items:center;gap:12px;background:var(--card);border-bottom:1px solid var(--bd);padding:10px 16px;min-height:49px}
+.brand{font-weight:800;letter-spacing:.1em;font-size:13px;color:var(--ac);padding-right:12px;border-right:1px solid var(--bd)}.brand small{color:var(--mu);font-weight:600}.crumb{color:var(--mu);font-size:14px}.crumb b{color:var(--tx)}
+.menu,.x{border-radius:8px;padding:4px 10px;font-size:18px}.x{position:absolute;top:10px;right:10px}
+.side{position:fixed;top:0;left:0;bottom:0;width:260px;background:var(--card);border-right:1px solid var(--bd);padding:56px 14px 20px;transform:translateX(-100%);transition:transform .25s;z-index:9;overflow-y:auto}.side.open{transform:none}
+.side .k{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--mu);margin:0 0 8px 10px}
+.side a{display:block;padding:9px 12px;border-left:3px solid transparent;color:var(--mu);text-decoration:none;font-size:15px;border-radius:0 8px 8px 0}.side a.on{border-color:var(--ac);color:var(--ac);background:var(--ac2);font-weight:600}
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.4);display:none;z-index:8}.scrim.on{display:block}
+@media(min-width:960px){.side{transform:none;top:49px;padding-top:24px;z-index:4}.shell{padding-left:260px}.menu,.x,.scrim{display:none!important}}
+.shell{counter-reset:sec}section h2:before{counter-increment:sec;content:"0" counter(sec);display:block;font-size:13px;color:var(--ac);letter-spacing:.14em;font-weight:700;margin-bottom:2px}
+.cover{margin:0 -18px;padding:56px 18px 34px;border-bottom:1px solid var(--bd)}.cover .eye{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--ac);font-weight:700;margin:0 0 10px}
+.cover .ds{font-size:17px;color:var(--tx);font-weight:600;margin:0 0 14px}.cover h1{font-size:clamp(36px,7vw,60px)}
+@media print{.top,.side,.scrim,.skip{display:none!important}.shell{padding:0!important}.cover{background:none}details>*{display:block!important}}
+h4{margin:16px 0 4px;font-size:15px}.kl{color:var(--mu)}.kl b{color:var(--tx)}.kl small{font-size:13px}
+table.tb{min-width:0;margin-top:8px;background:var(--card);border-radius:8px}table.tb th{text-align:left;background:var(--ac2);color:var(--tx)}table.tb th:last-child,table.tb td:last-child{text-align:right}table.tb td.n{color:var(--mu)}
+.pill{display:inline-block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;background:var(--ac2);color:var(--ac);border-radius:99px;padding:2px 10px;margin:4px 0}
+.cover h1 span,.eye{color:#6e8fa8}.eye{color:#4a6a80}.cover{border-bottom:3px solid #deecf0}.top{border-bottom-color:#deecf0}.brand{color:#070c26}
+h1,h1 span,h2,h3,h4,.sub,.cover .ds,.cover .eye,.grp>summary,.grp>summary b,.f>summary,section h2:before{color:#6e8fa8}
+.grp>summary small{color:#4a6a80}ol.st li:before,.step:before{background:#6e8fa8;color:#070c26}.bar i{background:#6e8fa8}.bar b{color:#6e8fa8}
+.sub,.cover .ds,h4,.grp>summary small,section h2:before{color:#070c26}
+.cover .eye{color:#070c26}.q div:before{content:"→";color:#6e8fa8;font-weight:700;margin-right:8px}
+</style></head><body>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<div class="top"><button class="menu" id="mb" aria-label="Abrir menu">☰</button><span class="brand">EJEQ <small>UFPR</small></span><span class="crumb">Gelo Saborizado / <b id="cr">Formulações e roteiros</b></span></div>
+<div class="scrim" id="sc"></div>
+<aside class="side" id="sd"><button class="x" id="xb" aria-label="Fechar menu">×</button><p class="k">Sumário</p>
+<a href="#form" class="on">Formulações e roteiros</a><a href="#comp">Comparativo</a><a href="#cal">Calorias</a><a href="#ing">Ingredientes</a><a href="#fb">Feedback</a></aside>
+<div class="shell">
+<div class="w">
+<header class="cover"><p class="eye">Estudo de formulação</p><h1>Gelo <span>Saborizado</span></h1><p class="ds">Melhoramento de produto · EJEQ · UFPR</p>
+</header>
+
+<section id="form"><h2>Formulações e roteiros</h2><p class="sub">Escolha uma linha, abra a formulação e veja objetivo, diferenças e passo a passo do teste.</p>
+<div class="card" style="margin-bottom:14px"><b>Antes de qualquer teste</b><ul class="tips"><li>Utensílios limpos e <b>bem enxaguados</b>, sem resíduo de detergente</li><li>Mãos higienizadas, cabelo protegido, sem celular, comida ou bebida</li><li>Balança de <b>0,1 g</b> para gomas e aditivos</li><li>Volumes separados saem da água total: <b>nunca adicione água extra</b></li></ul></div>
+<div id="fg"></div></section>
+<section id="comp"><h2>Comparativo de composição</h2><p class="sub">Quantidades para 4,5 L de solução · g e mL</p>
+<div class="card scroll"><table id="ct"></table></div></section>
+
+<section id="cal"><h2>Valor calórico aproximado</h2><p class="sub">Estimativa por 100 mL de solução (e por gelo de 200 mL ≈ 190 g, base de comparação). Gomas, ácidos, citrato e aromas contribuem pouco.</p>
+<div class="card"><div class="cal"><label>Calorias do xarope (kcal/100 mL) <input id="sk" type="number" value="250" min="0"></label><label>Polpa de maracujá (kcal/100 mL) <input id="pk" type="number" value="50" min="0"></label></div>
+<div id="bars"></div>
+<p class="note">Valores padrão são suposições: ajuste com o rótulo nutricional do seu xarope e da sua polpa. A diferença principal entre as linhas vem do xarope (açúcar) e, no maracujá, da polpa.</p></div></section>
+
+<section id="ing"><h2>Ingredientes: o que importa</h2><p class="sub">Só o diferencial de cada um e o enquadramento regulatório no Brasil (ANVISA).</p><div class="ing" id="ig"></div>
+<p class="note">Referências indicadas como orientação: confirmar limites máximos e categoria do produto nas normas vigentes antes da produção em escala.</p></section>
+
+<section id="fb"><h2>Como dar um bom feedback</h2><p class="sub">Detalhe vale mais que “gostei / não gostei”. Responda, para cada formulação:</p>
+<div class="q"><div>O que funcionou e deve ser mantido?</div><div>O que ficou abaixo do esperado?</div><div>Como se compara às outras ou à referência?</div><div>Qual característica mais se destacou?</div><div>Aumentar, reduzir, manter ou mudar o quê?</div><div>Algo inesperado?</div></div>
+<p class="note">Exemplo útil: “mais ácida que a F3, acidez forte na primeira mordida; ideal seria suave”.</p>
+</section>
+<footer>Propostas teóricas, a validar experimentalmente. Baseado no documento “MEL Wesley – Formulações”.</footer></div>
+</div>
+<script>
+const F=[
+{n:1,l:'Base',t:'Referência inicial',o:'Parâmetro de partida: mostra o papel de cada ingrediente nas características do gelo.',d:'Sem gomas. Só xarope, acidez e saborizante.',s:'Mais simples; tende a derreter mais rápido e ter menos corpo.',c:{x:500,ct:2,ac:2,sab:44}},
+{n:2,l:'Base',t:'Adaptação da fórmula atual',o:'Adapta a fórmula hoje usada para entender forças, limitações e oportunidades de melhoria.',d:'F1 + goma guar 0,5 g + xantana 0,5 g.',s:'Mais corpo e estabilidade; maior viscosidade.',c:{x:500,ct:2,gg:.5,gx:.5,ac:2,sab:44}},
+{n:3,l:'Maracujá',t:'Polpa no lugar do saborizante',o:'Opção diferenciada: sabor da fruta real, mudando também a estrutura do gelo. Segue o padrão da F2, ajustado pela polpa.',d:'Polpa 600 mL (água cai para 3.400 mL); xantana sobe para 1 g.',s:'Sabor natural, mais encorpado; acidez da fruta soma-se ao ácido cítrico.',c:{x:500,ct:2,gg:.5,gx:1,ac:2,p:600}},
+{n:4,l:'Maracujá',t:'Controle de estabilidade',o:'Observar viscosidade e resultado final do gelo ao variar a goma xantana.',d:'Igual à F3, mas com xantana 0,5 g (metade).',s:'Menos viscosa que a F3; comparar derretimento e textura.',c:{x:500,ct:2,gg:.5,gx:.5,ac:2,p:600}},
+{n:5,l:'Maracujá',t:'Sem ácido cítrico',o:'Considera a acidez natural do maracujá e remove o ácido cítrico.',d:'Igual à F3, sem ácido cítrico.',s:'Menos ácida; sabor de fruta mais suave e natural.',c:{x:500,ct:2,gg:.5,gx:1,p:600}},
+{n:6,l:'Coco',t:'Base do coco',o:'Parâmetro inicial para o gelo de coco: proporção entre ingredientes e contribuição de cada um.',d:'Igual à F1, com saborizante de coco.',s:'Referência do coco, sem gomas.',c:{x:500,ct:2,ac:2,sab:44}},
+{n:7,l:'Coco',t:'Pectina no lugar da xantana',o:'Testar a pectina (como sugerido no estudo): estabilidade com menor aumento de viscosidade após o derretimento.',d:'Guar 0,5 g + pectina 1 g (sem xantana).',s:'Líquido derretido menos espesso; preparo da pectina exige atenção.',c:{x:500,ct:2,gg:.5,pe:1,ac:2,sab:44}},
+{n:8,l:'Coco',t:'Conservação com sorbato',o:'Verificar se o sorbato de potássio melhora a conservação e protege o aroma do saborizante, em comparação com a atual.',d:'F2 em coco + sorbato de potássio 2 g.',s:'Foco em validade e aroma, não em textura.',c:{x:500,ct:2,gg:.5,gx:.5,ac:2,sb:2,sab:44}}];
+const rows=[['Xarope pronto (mL)','x'],['Polpa de maracujá (mL)','p'],['Saborizante (g)','sab'],['Citrato de sódio (g)','ct'],['Ácido cítrico (g)','ac'],['Goma guar (g)','gg'],['Goma xantana (g)','gx'],['Pectina (g)','pe'],['Sorbato de potássio (g)','sb']];
+const tabs=['Todas','Base','Maracujá','Coco'];let cur='Todas';
+const $=i=>document.getElementById(i);
+function kc(f){const s=+$('sk').value||0,p=+$('pk').value||0;return ((f.c.x||0)/100*s+(f.c.p||0)/100*p)/4500*100}
+const END='Distribua volumes iguais nas formas e congele a −18 °C. Confira após 4 h; prolongue até solidificar.';
+const AC='Dissolva 2 g de ácido cítrico nos 50–100 mL reservados e 2 g de citrato de sódio em uma pequena porção da mistura; adicione ao liquidificador, um de cada vez.';
+const GU=(a,x)=>`Hidrate as gomas na água separada (${a} mL): 0,5 g de guar aos poucos, depois ${x} g de xantana, mexendo 5–10 min. Repouse 20 min até ficar uniforme e sem grumos.`;
+const LQ='Liquidificador: água restante + 500 mL de xarope, 1 min.',GA='Adicione as gomas em velocidade baixa, ~1 min.',PO='Adicione 600 mL de polpa de maracujá e misture 1–2 min, até uniforme.';
+const S={1:['Meça 4.000 mL de água; separe 50–100 mL para o ácido.','Liquidificador: água restante + 500 mL de xarope, 1 min em velocidade média.',AC+' Velocidade baixa, ~30 s após cada adição.','Saborizante (44 g ou indicação do fornecedor), 1 min.',END],
+2:['Meça 4.000 mL de água; separe 200 mL (gomas) e 50–100 mL (ácido).',GU(200,'0,5'),LQ,GA,AC,'Saborizante 44 g, 1 min.',END],
+3:['Meça 3.400 mL de água; separe 300 mL (gomas) e 50–100 mL (ácido).',GU(300,'1'),LQ,GA,AC,PO,END],
+4:['Meça 3.400 mL de água; separe 300 mL (gomas) e 50–100 mL (ácido).',GU(300,'0,5'),LQ,GA,AC,PO,END],
+5:['Meça 3.400 mL de água; separe 300 mL (gomas) e uma pequena porção para o citrato.',GU(300,'1'),LQ,GA,'Dissolva 2 g de citrato em pequena porção de água e adicione, 30 s. Sem ácido cítrico.',PO,END],
+6:['Meça 4.000 mL de água; separe 50–100 mL para o ácido.','Liquidificador: água restante + 500 mL de xarope, 1 min em velocidade média.',AC+' Velocidade baixa, ~30 s após cada adição.','Saborizante de coco 44 g, 1 min.',END],
+7:['Meça 4.000 mL; separe 100 mL (guar), 200 mL (pectina) e 50–100 mL (ácido).','Hidrate 0,5 g de guar nos 100 mL (5–10 min) e repouse 20 min.','Pectina: 1 g nos 200 mL, seguindo a ficha do fabricante (pode exigir aquecimento). Deixe esfriar.',LQ,'Adicione a guar e depois a pectina, velocidade baixa, ~1 min cada.',AC,'Saborizante de coco 44 g, 1 min.',END],
+8:['Meça 4.000 mL; separe 200 mL (gomas) e 50–100 mL (ácido).',GU(200,'0,5'),LQ,'Dissolva à parte 2 g de ácido, 2 g de citrato e 2 g de sorbato de potássio; adicione um de cada vez.',GA,'Saborizante de coco 44 g, 1 min.',END]};
+const G=[['Base','F1 e F2 · sabor com saborizante, com e sem gomas'],['Maracujá','F3 a F5 · polpa da fruta no lugar do saborizante'],['Coco','F6 a F8 · base, pectina e conservante']];
+const T={1:'Referência',2:'Fórmula atual',3:'Polpa',4:'Estabilidade',5:'Acidez',6:'Base coco',7:'Pectina',8:'Conservação'};
+function tb(f){const w=f.c.p?3400:4000;return '<table class="tb"><tr><th>Ingrediente</th><th>Quantidade (4,5 L)</th></tr><tr><td>Água filtrada</td><td>'+w+' mL</td></tr>'+rows.filter(r=>f.c[r[1]]).map(r=>{const m=r[0].match(/^(.*) \((.*)\)$/),v=f.c[r[1]];return '<tr><td>'+m[1]+'</td><td>'+(r[1]=='sab'?'44 g*':v+' '+m[2])+'</td></tr>'}).join('')+'</table><p class="note">*ou o indicado pelo fornecedor</p>'}
+function rf(){$('fg').innerHTML=G.map(g=>`<details class="grp"><summary><span><b>${g[0]}</b><small>${g[1]}</small></span></summary><div class="in">`+F.filter(f=>f.l==g[0]).map(f=>`<details class="f"><summary>Formulação ${f.n} · ${T[f.n]}<span class="tag">${f.l}</span></summary><div class="in"><p>${f.o}</p><p class="kl">≈ <b class="kv" data-n="${f.n}"></b> kcal / 100 mL · <b class="kv2" data-n="${f.n}"></b> kcal / gelo de 200 mL <small>(valores aproximados)</small></p>${tb(f)}<div class="diff"><b>Muda:</b> ${f.d}</div><h4>Alterações sensoriais esperadas</h4><p>${f.s}</p><h4>Modo de preparo e teste</h4><ol class="st">${S[f.n].map(t=>`<li><span>${t}</span></li>`).join('')}</ol></div></details>`).join('')+'</div></details>').join('')}
+$('ct').innerHTML='<tr><th></th>'+F.map(f=>`<th>F${f.n}</th>`).join('')+'</tr>'+'<tr><td>Água filtrada (mL)</td>'+F.map(f=>`<td class="v">${f.c.p?3400:4000}</td>`).join('')+'</tr>'+rows.map(r=>`<tr><td>${r[0]}</td>`+F.map(f=>{const v=f.c[r[1]];return v?`<td class="v">${r[1]=='sab'?'44*':v}</td>`:'<td class="n">–</td>'}).join('')+'</tr>').join('');
+function rb(){const m=Math.max(...F.map(kc),1);$('bars').innerHTML=F.map(f=>{const k=kc(f);return `<div class="bar"><b>F${f.n}</b><i style="width:${k/m*100}%"></i><span>${k.toFixed(0)} kcal · ${(k*2).toFixed(0)}/gelo</span></div>`}).join('');document.querySelectorAll('.kv').forEach(e=>e.textContent=Math.round(kc(F[e.dataset.n-1])));document.querySelectorAll('.kv2').forEach(e=>e.textContent=Math.round(kc(F[e.dataset.n-1])*2))}
+rf();$('sk').oninput=$('pk').oninput=rb;rb();
+const I=[
+['Xarope pronto','Doçura e corpo','Principal fonte de calorias. Açúcar baixa o ponto de congelamento: gelo mais macio.','Alimento (não é aditivo). Observar rotulagem nutricional e declaração de açúcares.'],
+['Ácido cítrico','INS 330 · acidulante','Dá acidez e realça o sabor frutado.','Aditivo: RDC 778/2023 e IN 211/2023 (ANVISA).'],
+['Citrato de sódio','INS 331 · regulador de acidez','Equilibra o pH e suaviza a acidez.','Aditivo: RDC 778/2023 e IN 211/2023. Contém sódio.'],
+['Goma guar','INS 412 · espessante','Retém água e dá corpo. Precisa ser hidratada antes.','Aditivo: RDC 778/2023 e IN 211/2023.'],
+['Goma xantana','INS 415 · estabilizante','Forte efeito de viscosidade em pouca dose; atua junto à guar.','Aditivo: RDC 778/2023 e IN 211/2023.'],
+['Pectina','INS 440 · gelificante','Hipótese: estabiliza com menos viscosidade após derreter. Preparo depende do tipo (ficha do fabricante).','Aditivo: RDC 778/2023 e IN 211/2023.'],
+['Sorbato de potássio','INS 202 · conservante','Prolonga a conservação; age melhor em meio ácido. Único com limite máximo mais crítico.','Aditivo com limite máximo definido: respeitar a IN 211/2023 e declarar na rotulagem.'],
+['Saborizante','Aroma de coco ou outro','Dosar conforme o fornecedor (referência: 44 g).','Aromatizantes: RDC 2/2007 (ANVISA). Verificar a declaração “aroma” no rótulo.'],
+['Polpa de maracujá','Sabor natural da fruta','Substitui o saborizante; traz acidez própria, calorias e textura.','Padrões de identidade de polpa de fruta: IN MAPA 37/2018.']];
+$('ig').innerHTML=I.map(i=>`<div class="card"><h3>${i[0]}</h3><span class="pill">${i[1]}</span><p>${i[2]}</p><div class="law"><b>Legislação:</b> ${i[3]}</div></div>`).join('');
+const mb=$('mb'),sd=$('sd'),sc=$('sc'),tg=o=>{sd.classList.toggle('open',o);sc.classList.toggle('on',o)};
+mb.onclick=()=>tg(true);$('xb').onclick=sc.onclick=()=>tg(false);sd.querySelectorAll('a').forEach(a=>a.onclick=()=>tg(false));
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){const id=x.target.id;sd.querySelectorAll('a').forEach(a=>{const on=a.getAttribute('href')=='#'+id;a.classList.toggle('on',on);if(on)$('cr').textContent=a.textContent})}}),{rootMargin:'-20% 0px -70% 0px'});
+document.querySelectorAll('section[id]').forEach(x=>io.observe(x));
+addEventListener('beforeprint',()=>document.querySelectorAll('details').forEach(d=>d.open=true));
+</script></body></html>
